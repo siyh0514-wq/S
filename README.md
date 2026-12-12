@@ -15,4 +15,8 @@ The engine compares each post with earlier posts on the same account, platform, 
 
 인스타 카드뉴스·릴스, 유튜브 쇼츠·일반 영상 분석용 독립 모듈입니다. 저장·공유·좋아요·댓글·팔로워/구독자 전환, 시간당 조회수, 평균 시청 비율 및 계정별 기준 대비 성과를 계산합니다. 훅·커버·CTA·주제는 사용자가 기록한 텍스트로 보존합니다. 실제 자료 없이는 결과를 생성하지 않으며 바이럴을 보장하지 않습니다.
 
-Tests included; actual execution not yet verified. Repository-wide license not yet established.
+Tests included; actual execution not yet verified. Original source and documentation are available under the [MIT License](LICENSE). Third-party fonts, services, logos and user-provided data are not relicensed.
+
+## Turn analytics into cards
+
+Use [Card News Studio](https://github.com/siyh0514-wq/muea.v) to convert a selected observation from the report into a story JSON and render it offline or in Figma. No metrics are automatically fetched and no outcomes are guaranteed.
